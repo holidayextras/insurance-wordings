@@ -65,6 +65,20 @@
     "hadExtractionWarnings": true
   },
   {
+    "id": "aggregator-wording/idol/22-07-2026-onwards/hx-idol-0726",
+    "title": "HX_IDOL_0726",
+    "path": "wordings/aggregator-wording/idol/22-07-2026-onwards/hx-idol-pw-08-22-07-2026.md",
+    "sourcePath": "Aggregator wording/IDOL/22 07 2026 - Onwards/HX_IDOL_0726.pdf",
+    "sourceFormat": "pdf",
+    "sourceSha256": "d1cd14d890c8c0f46c590def04ade8614f651cfbe817d5e41911ebcff9cbd94f",
+    "sourceUrl": "https://www.holidayextras.com/images/groups/insurancemagenta/policy_wording/HX_IDOL_0726.pdf",
+    "duplicateOf": null,
+    "characters": 200747,
+    "error": null,
+    "pages": 86,
+    "hadExtractionWarnings": true
+  },
+  {
     "id": "aggregator-wording/idol/23-01-2026-23-02-2026/hx-idol-pw-06-23-01-2026-1",
     "title": "HX-IDOL-PW_06_23-01-2026 (1)",
     "path": "wordings/aggregator-wording/idol/23-01-2026-23-02-2026/hx-idol-pw-06-23-01-2026-1.md",
@@ -84,6 +98,20 @@
     "sourcePath": "Aggregator wording/IDOL/23-01-2026 - 23-02-2026/HX-IDOL-PW_06_23-01-2026.pdf",
     "sourceFormat": "pdf",
     "sourceSha256": "21e3d04bb326f554933ec9d8eb3d6dbe1f7893f4fca1520782368fb49d02c6c4",
+    "duplicateOf": null,
+    "characters": 197319,
+    "error": null,
+    "pages": 84,
+    "hadExtractionWarnings": true
+  },
+  {
+    "id": "aggregator-wording/idol/23-01-2026-23-02-2026/hx-idol-0126",
+    "title": "HX_IDOL_0126",
+    "path": "wordings/aggregator-wording/idol/23-01-2026-23-02-2026/hx-idol-pw-06-23-01-2026.md",
+    "sourcePath": "Aggregator wording/IDOL/23-01-2026 - 23-02-2026/HX_IDOL_0126.pdf",
+    "sourceFormat": "pdf",
+    "sourceSha256": "099d29198a0f18aa4f2d8ae199e461e0f2c4179a7dc3758d65f107ffd64b3c72",
+    "sourceUrl": "https://www.holidayextras.com/images/groups/insurancemagenta/policy_wording/HX_IDOL_0126.pdf",
     "duplicateOf": null,
     "characters": 197319,
     "error": null,
@@ -630,6 +658,20 @@
     "sourcePath": "Aggregator wording/Old Wordings/2025 Wordings/14-01-2025 - 25-03-2025/HX-MSM-PW - 02 - 22-11-2024 V1.pdf",
     "sourceFormat": "pdf",
     "sourceSha256": "9ada8ef3d79ecf6885d1c3c28afe1958696d75836ebd1315f75ac09c5809cca8",
+    "duplicateOf": null,
+    "characters": 245347,
+    "error": null,
+    "pages": 90,
+    "hadExtractionWarnings": true
+  },
+  {
+    "id": "aggregator-wording/old-wordings/2025-wordings/14-01-2025-25-03-2025/hx-msm-0125",
+    "title": "HX_MSM_0125",
+    "path": "wordings/aggregator-wording/old-wordings/2025-wordings/14-01-2025-25-03-2025/hx-msm-pw-02-22-11-2024-v1.md",
+    "sourcePath": "Aggregator wording/Old Wordings/2025 Wordings/14-01-2025 - 25-03-2025/HX_MSM_0125.pdf",
+    "sourceFormat": "pdf",
+    "sourceSha256": "858b5136cfcfbad1204b467eecd1e0f4215b1dd7c518245fe562c3c0ae3c1954",
+    "sourceUrl": "https://www.holidayextras.com/images/groups/insurancemagenta/policy_wording/HX_MSM_0125.pdf",
     "duplicateOf": null,
     "characters": 245347,
     "error": null,
@@ -1742,6 +1784,20 @@
     "hadExtractionWarnings": true
   },
   {
+    "id": "cruise/2025-wordings/20-11-2025-17-12-2025/ergocruise1125",
+    "title": "ERGOCruise1125",
+    "path": "wordings/cruise/2025-wordings/20-11-2025-17-12-2025/hx-cruise-pw-17-04-11-2025.md",
+    "sourcePath": "Cruise/2025 Wordings/20-11-2025 - 17-12-2025/ERGOCruise1125.pdf",
+    "sourceFormat": "pdf",
+    "sourceSha256": "95f69af0735009a0b9eb6fe7a3d31ade76eaa9cd0423982e8fdab686d5158950",
+    "sourceUrl": "https://www.holidayextras.com/images/groups/insurancemagenta/policy_wording/ERGOCruise1125.pdf",
+    "duplicateOf": null,
+    "characters": 213747,
+    "error": null,
+    "pages": 90,
+    "hadExtractionWarnings": true
+  },
+  {
     "id": "cruise/2025-wordings/20-11-2025-17-12-2025/large-print/hx-cruise-pw-18-18-12-2025-large-text-2",
     "title": "HX-CRUISE-PW_18_18-12-2025_LARGE_TEXT (2)",
     "path": "wordings/cruise/2025-wordings/20-11-2025-17-12-2025/large-print/hx-cruise-pw-18-18-12-2025-large-text-2.md",
@@ -1774,6 +1830,20 @@
     "sourcePath": "Cruise/22-07-2026 - Onwards/HX-CRUISE-PW_20_22-07-2026 (1)_Stacked.pdf",
     "sourceFormat": "pdf",
     "sourceSha256": "4343687131384e08f5293a134ae3dda37af2bbb2f850c489faeb9461569e9cae",
+    "duplicateOf": null,
+    "characters": 245441,
+    "error": null,
+    "pages": 105,
+    "hadExtractionWarnings": true
+  },
+  {
+    "id": "cruise/22-07-2026-onwards/ergocruise0726-fdstacked",
+    "title": "ERGOCruise0726_FDstacked",
+    "path": "wordings/cruise/22-07-2026-onwards/hx-cruise-pw-20-22-07-2026-1-stacked.md",
+    "sourcePath": "Cruise/22-07-2026 - Onwards/ERGOCruise0726_FDstacked.pdf",
+    "sourceFormat": "pdf",
+    "sourceSha256": "18d33250ab3e0c51da0cd8d583612638b87223ac4239b7b1e64b66c0eb76c277",
+    "sourceUrl": "https://www.holidayextras.com/images/groups/insurancemagenta/policy_wording/ERGOCruise0726_FDstacked.pdf",
     "duplicateOf": null,
     "characters": 245441,
     "error": null,
@@ -2724,6 +2794,20 @@
     "hadExtractionWarnings": true
   },
   {
+    "id": "non-cruise/2025-wordings/19-11-2025-17-12-2025/ergo1125",
+    "title": "ERGO1125",
+    "path": "wordings/non-cruise/2025-wordings/19-11-2025-17-12-2025/hx-direct-pw-16-04-11-2025.md",
+    "sourcePath": "Non-Cruise/2025 Wordings/19-11-2025 - 17-12-2025/ERGO1125.pdf",
+    "sourceFormat": "pdf",
+    "sourceSha256": "5d9eb8608e7a3ad30767ac1e1f6158908112caaaa809b040385b32ef04dc29ab",
+    "sourceUrl": "https://www.holidayextras.com/images/groups/insurancemagenta/policy_wording/ERGO1125.pdf",
+    "duplicateOf": null,
+    "characters": 206446,
+    "error": null,
+    "pages": 87,
+    "hadExtractionWarnings": true
+  },
+  {
     "id": "non-cruise/22-07-2026-onwards/hx-direct-pw-19-22-07-2026-002",
     "title": "HX-DIRECT-PW_19_22-07-2026 (002)",
     "path": "wordings/non-cruise/22-07-2026-onwards/hx-direct-pw-19-22-07-2026-002.md",
@@ -3125,6 +3209,20 @@
     "hadExtractionWarnings": true
   },
   {
+    "id": "partner-cruise/22-07-2026-onwards/ergospecialistcruise0726-fdstacked",
+    "title": "ERGOSpecialistCruise0726_FDstacked",
+    "path": "wordings/partner-cruise/22-07-2026-onwards/hx-specialistcruise-pw-07-22-07-2026-stacked.md",
+    "sourcePath": "Partner Cruise/22-07-2026 - Onwards/ERGOSpecialistCruise0726_FDstacked.pdf",
+    "sourceFormat": "pdf",
+    "sourceSha256": "2d3bb37ed658c3bf0974b3035f8a9e42d9e3204c5ae2347458b318f89444195d",
+    "sourceUrl": "https://www.holidayextras.com/images/groups/insurancemagenta/policy_wording/ERGOSpecialistCruise0726_FDstacked.pdf",
+    "duplicateOf": null,
+    "characters": 247347,
+    "error": null,
+    "pages": 105,
+    "hadExtractionWarnings": true
+  },
+  {
     "id": "partner-cruise/22-07-2026-onwards/large-print/hx-specialistcruise-pw-07-22-07-2026-large-text",
     "title": "HX-SPECIALISTCRUISE-PW_07_22-07-2026_LARGE_TEXT",
     "path": "wordings/partner-cruise/22-07-2026-onwards/large-print/hx-specialistcruise-pw-07-22-07-2026-large-text.md",
@@ -3148,6 +3246,48 @@
     "characters": 241237,
     "error": null,
     "pages": 149,
+    "hadExtractionWarnings": true
+  },
+  {
+    "id": "aggregator-wording/msm/22-07-2026-onwards/hx-msm-0726",
+    "title": "Holiday Extras MoneySuperMarket Travel Insurance Policy Wording",
+    "path": "wordings/aggregator-wording/msm/22-07-2026-onwards/hx-msm-0726.md",
+    "sourcePath": "Aggregator wording/MSM/22 07 2026 - Onwards/HX_MSM_0726.pdf",
+    "sourceFormat": "pdf",
+    "sourceSha256": "a517598b37a999148eb31142430e65b09c806028c13013e81b44f5c331d6e93c",
+    "sourceUrl": "https://www.holidayextras.com/images/groups/insurancemagenta/policy_wording/HX_MSM_0726.pdf",
+    "duplicateOf": null,
+    "characters": 200769,
+    "error": null,
+    "pages": 86,
+    "hadExtractionWarnings": true
+  },
+  {
+    "id": "live-policy-documents/22-07-2026-onwards/ergospecialistcruise1026-fdstacked",
+    "title": "Holiday Extras Specialist Cruise Travel Insurance Policy Wording",
+    "path": "wordings/live-policy-documents/22-07-2026-onwards/ergospecialistcruise1026-fdstacked.md",
+    "sourcePath": "Live Policy Documents/22-07-2026 - Onwards/ERGOSpecialistCruise1026_FDstacked.pdf",
+    "sourceFormat": "pdf",
+    "sourceSha256": "788f260d35946001ac4f0e7c972a5e831cfda190957e03b2330af08af7a587a1",
+    "sourceUrl": "https://www.holidayextras.com/images/groups/insurancemagenta/policy_wording/ERGOSpecialistCruise1026_FDstacked.pdf",
+    "duplicateOf": null,
+    "characters": 248318,
+    "error": null,
+    "pages": 105,
+    "hadExtractionWarnings": true
+  },
+  {
+    "id": "aggregator-wording/idol/29-10-2025-22-01-2026/hx-idol-1025v2",
+    "title": "Holiday Extras IDOL Travel Insurance Policy Wording",
+    "path": "wordings/aggregator-wording/idol/29-10-2025-22-01-2026/hx-idol-1025v2.md",
+    "sourcePath": "Aggregator wording/IDOL/29-10-2025 - 22-01-2026/HX_IDOL_1025v2.pdf",
+    "sourceFormat": "pdf",
+    "sourceSha256": "b6baa366d015069183ddd14e53265fb26f2282b52a8aa9f72e61aae259e2d0bd",
+    "sourceUrl": "https://www.holidayextras.com/images/groups/insurancemagenta/policy_wording/HX_IDOL_1025v2.pdf",
+    "duplicateOf": null,
+    "characters": 196764,
+    "error": null,
+    "pages": 84,
     "hadExtractionWarnings": true
   }
 ]
